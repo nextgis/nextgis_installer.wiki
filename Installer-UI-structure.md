@@ -24,6 +24,9 @@
 | - xml2
 | - zlib
 |
++ python bin
+| - python.dll
+|
 + pyhton packages
 | - numpy
 | - psycopg2
