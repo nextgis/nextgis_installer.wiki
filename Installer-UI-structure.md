@@ -25,7 +25,7 @@
 | - zlib
 |
 + python bin
-| - python.dll
+| - python (python.dll)
 |
 + pyhton packages
 | - numpy
