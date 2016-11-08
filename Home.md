@@ -1,10 +1,15 @@
 # Packages structure
 
 + basic libraries
+
 | - Qt
+
      | - ?
+
 | - cURL
+
 | - OpenSSL
+
 | - expat
 | - Tiff
 | - iconv
