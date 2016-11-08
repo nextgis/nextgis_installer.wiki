@@ -4,6 +4,9 @@
 + basic libraries
 | - Qt
      | - ?
+| - QWT
+| - QWT Polar
+| - QCA
 | - cURL
 | - OpenSSL
 | - expat
@@ -21,6 +24,12 @@
 | - xml2
 | - zlib
 |
++ pyhton packages
+| - numpy
+| - psycopg2
+| - PyQt4
+| - sip
+| - ...
 + spatial libraries
 | - GDAL
 | - GEOS
