@@ -26,11 +26,12 @@
 | - ecw
 | - mrsid
 |
-+ python bin
-| - python (python.dll)
-|
-+ pyhton packages
-| - python_packages (psycopg2, PyQt4, sip)
++ python
+| - python (bin/python.dll, lib\Python27\... - тут стандартные пакеты)
+| - numpy
+| - psycopg2
+| - PyQt4
+| - ...
 |
 + spatial libraries
 | - GDAL
