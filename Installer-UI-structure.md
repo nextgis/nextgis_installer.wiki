@@ -31,7 +31,7 @@
 | - numpy
 | - psycopg2
 | - PyQt4
-| - ...
+| - sip
 |
 + spatial libraries
 | - GDAL
