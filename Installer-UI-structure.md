@@ -11,6 +11,8 @@ After installation:
 
 2) Create entry in Start menu to NextGIS QGIS ngq.bat file;
 
+3) Create entry in Start menu to NextGIS QGIS user guide - UserGuide-ru.pdf file for rus, UserGuide-en for en;
+
 
 #### GDAL
 ...
@@ -69,6 +71,7 @@ After installation:
 | - ngqgis-providers
 | - ngqgis-providers-common
 | - python-ngqgis
+| - manuals (UserGuide-en, UserGuide-ru)
 |
 + NextGIS Formbuilder
 ```
