@@ -41,8 +41,16 @@
 | - proj4
 |
 + NextGIS QGIS
-| - Bin
-| - Core
-| -
+| - libngqgis-analysis
+| - libngqgis-app
+| - libngqgis-core
+| - libngqgis-gui
+| - libngqgis-networkanalysis
+| - ngqgis
+| - ngqgis-common
+| - ngqgis-providers
+| - ngqgis-providers-common
+| - python-ngqgis
+|
 + NextGIS Formbuilder
 ```
