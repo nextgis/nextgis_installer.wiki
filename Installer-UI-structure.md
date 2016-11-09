@@ -1,13 +1,15 @@
-# Additional steps for installer:
+## Additional steps for installer:
 
+####QGIS
 Before installation:
 <no steps>
-
 After installation:
 1) Create desktop icon to QGIS .bat file;
 2) Create entry in Start menu to QGIS .bat file;
+####GDAL
+...
 
-# Packages structure
+## Packages structure
 
 ```
 + basic libraries
