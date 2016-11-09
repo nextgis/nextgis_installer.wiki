@@ -23,16 +23,15 @@
 | - sqlite3
 | - xml2
 | - zlib
+| - ecw
+| - mrsid
 |
 + python bin
 | - python (python.dll)
 |
 + pyhton packages
-| - numpy
-| - psycopg2
-| - PyQt4
-| - sip
-| - ...
+| - python_packages (psycopg2, PyQt4, sip)
+|
 + spatial libraries
 | - GDAL
 | - GEOS
