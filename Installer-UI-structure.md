@@ -60,6 +60,7 @@ After installation:
 | - libngqgis-core
 | - libngqgis-gui
 | - libngqgis-networkanalysis
+| - libngqgispython
 | - ngqgis
 | - ngqgis-common
 | - ngqgis-providers
