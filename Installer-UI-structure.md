@@ -20,7 +20,7 @@ After installation:
 ## Packages structure
 
 ```
-+ basic libraries
++ common libraries
 | - Qt
      | - ?
 | - QWT
