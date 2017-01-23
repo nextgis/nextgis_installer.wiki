@@ -22,7 +22,8 @@ After installation:
 ```
 + common libraries
 | - Qt
-     | - ?
+     | - Qt4
+     | - Qt5
 | - QWT
 | - QWT Polar
 | - QCA
@@ -51,6 +52,7 @@ After installation:
 | - psycopg2
 | - PyQt4
 | - sip
+| - python-gdal
 |
 + spatial libraries
 | - GDAL
@@ -58,6 +60,13 @@ After installation:
 | - GeoTIFF
 | - HDF
 | - proj4
+|
++ Utilities
+| - gdal-bin
+| - curl-bin
+| - openssl-bin
+| - sqlite-bin
+| - proj-bin
 |
 + NextGIS QGIS
 | - libngqgis-analysis
