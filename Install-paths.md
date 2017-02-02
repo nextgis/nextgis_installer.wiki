@@ -4,11 +4,11 @@ This document about standard install path for installer files (components).
 
 # Windows
 
-TBD
+**TBD**
 
 # Linux 
 
-TBD
+**TBD**
 
 # Mac OS X
 
@@ -16,6 +16,7 @@ Everything are installed into NextGIS directory. User can select the directory p
 
 Directories structure:
 
+```
 + NextGIS
 |-+ Applications
   |- curl.app
@@ -51,6 +52,7 @@ Directories structure:
 ...
 |-+ usr 
   |- bin
+```
 
 * NextGIS/Applications - applications folder
 * NextGIS/Library/Frameworks - common for all programs frameworks folder
