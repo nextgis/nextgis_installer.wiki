@@ -21,12 +21,11 @@ After installation:
 
 ```
 + common libraries
-| - Qt
-     | - Qt4
-     | - Qt5
+| - Qt4
+| - Qt5
 | - QWT
-| - QWT Polar
 | - QCA
+| - QScintilla
 | - cURL
 | - OpenSSL
 | - expat
@@ -35,14 +34,14 @@ After installation:
 | - jbig
 | - jpeg
 | - jpeg12
-| - json-c
+| - jsonc
 | - png
 | - lzma
 | - VC redistribute (msvcp120, msvcr120)
 | - pq
-| - sqlite3
+| - sqlite
 | - xml2
-| - zlib
+| - z
 | - ecw
 | - mrsid
 |
@@ -52,29 +51,33 @@ After installation:
 | - psycopg2
 | - PyQt4
 | - sip
-| - python-gdal
+| - gdal
 |
 + spatial libraries
 | - GDAL
 | - GEOS
+| - geos_c
 | - GeoTIFF
 | - HDF
 | - proj4
+| - Spatialite
+| - SpatialIndex
+| - SpatialIndex_c
 |
 + Utilities
-| - gdal-bin
-| - curl-bin
-| - openssl-bin
-| - sqlite-bin
-| - proj-bin
+| - gdal
+| - curl
+| - openssl
+| - sqlite
+| - proj
+| - qca
 |
 + NextGIS QGIS
-| - libngqgis-analysis
-| - libngqgis-app
-| - libngqgis-core
-| - libngqgis-gui
-| - libngqgis-networkanalysis
-| - libngqgispython
+| - libanalysis
+| - libapp
+| - libcore
+| - libgui
+| - libpython
 | - ngqgis
 | - ngqgis-common
 | - ngqgis-providers
