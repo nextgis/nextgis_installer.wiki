@@ -4,7 +4,17 @@ This document about standard install path for installer files (components).
 
 # Windows
 
-**TBD**
+Everything are installed into NextGIS directory. User can select the directory path. Default path is C:\Program Files.
+
+Directories structure:
+
+```
++ NextGIS
+|- bin
+|- include
+|- lib
+|- share
+```
 
 # Linux 
 
