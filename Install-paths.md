@@ -12,8 +12,18 @@ Directories structure:
 + NextGIS
 |- bin
 |- include
-|- lib
-|- share
+|-+ lib
+  |-+ ngqgis
+  | |- plugins
+  |
+  |-+ qca
+  | |- crypto
+  |
+  |-+ qt4
+    |- plugins
+|-+ share
+  |-+ qt4
+    |- translations
 ```
 
 # Linux 
