@@ -39,8 +39,6 @@ Directories structure:
 ```
 + NextGIS
 |-+ Applications
-  |- curl.app
-  |- gdal.app
   |- ngqgis.app
 ...
 |-+ Library
@@ -71,7 +69,9 @@ Directories structure:
     |- Qt4
 ...
 |-+ usr 
-  |- bin
+  |-+ bin
+    |- gdalinfo
+    |- curl
 ```
 
 * NextGIS/Applications - applications folder
@@ -79,4 +79,4 @@ Directories structure:
 * NextGIS/Library/Plugins - plugins folder
 * NextGIS/Library/Python - python packages
 * NextGIS/Library/Translations - translation files install here 
-* NextGIS/usr/bin - folder for symlinks to console applications from applications folder
+* NextGIS/usr/bin - folder for console applications or symlinks to them
