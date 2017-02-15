@@ -1,5 +1,6 @@
 # Mac OS X
 
+```
 com.nextgis.qgis
     Applications/ngqgis.app/Contents/MacOS/ngqgis
     Applications/ngqgis.app/Contents/Info.plist
@@ -36,3 +37,4 @@ com.nextgis.python.qgis
 
 com.nextgis.qgis.plugins
     Library/Plugins/Qt4/ngqgis
+```
