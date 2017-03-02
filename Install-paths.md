@@ -22,6 +22,9 @@ Directories structure:
   |-+ qt4
   | |- plugins
   |
+  |-+ qt5
+  | |-plugins
+  |
   |-+ Python27
     |-+ site-packages
       |- numpy
@@ -29,6 +32,9 @@ Directories structure:
 ...
 |-+ share
   |-+ qt4
+  | |- translations
+  |
+  |-+ qt5
     |- translations
 ```
 
