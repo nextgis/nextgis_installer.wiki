@@ -20,7 +20,11 @@ Directories structure:
   | |- crypto
   |
   |-+ qt4
-    |- plugins
+  | |- plugins
+  |
+  |-+ Python27
+    |- site-packages
+...
 |-+ share
   |-+ qt4
     |- translations
