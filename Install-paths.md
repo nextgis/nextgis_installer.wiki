@@ -23,7 +23,9 @@ Directories structure:
   | |- plugins
   |
   |-+ Python27
-    |- site-packages
+    |-+ site-packages
+      |- numpy
+      |- osgeo
 ...
 |-+ share
   |-+ qt4
